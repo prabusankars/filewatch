@@ -1,0 +1,4 @@
+filepattern,source,destination
+*.txt,/home/user/filewatch/tmp/input,/home/user/filewatch/tmp/output
+*.pdf,/home/user/filewatch/tmp/input,/home/user/filewatch/tmp/output
+data_*.csv,/home/user/filewatch/tmp/input,/home/user/filewatch/tmp/output
